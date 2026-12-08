@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn French with Diana through friendly, personalised online and in-person French lessons for learners of all ages.">
+  <title>French with Diana | Friendly French Lessons</title>
+  <style>
+    :root {
+      --navy: #172b4d;
+      --blue: #28466f;
+      --red: #c94b50;
+      --cream: #fbf8f1;
+      --ink: #253044;
+      --muted: #667085;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--cream); line-height: 1.6; }
+    a { color: inherit; }
+    .container { width: min(1100px, 90%); margin: auto; }
+    header { background: rgba(251,248,241,.96); border-bottom: 1px solid #e9e3d8; position: sticky; top: 0; z-index: 10; }
+    .nav { min-height: 76px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { text-decoration: none; font-family: Georgia, serif; font-size: 1.15rem; font-weight: bold; color: var(--navy); }
+    .brand span { display: block; font:  .72rem Arial, sans-serif; letter-spacing: .13em; color: var(--red); text-transform: uppercase; }
+    nav { display: flex; flex-wrap: wrap; gap: 22px; align-items: center; }
+    nav a { text-decoration: none; font-size: .92rem; color: var(--navy); }
+    nav a:hover { color: var(--red); }
+    .button { display: inline-block; background: var(--red); color: white; padding: 13px 21px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: .2s; }
+    .button:hover { background: #a9363d; transform: translateY(-1px); }
+    .button.secondary { background: transparent; border: 1px solid var(--navy); color: var(--navy); }
+    .hero { padding: 95px 0 90px; background: linear-gradient(115deg, #f7f0e5 0%, #fbf8f1 60%, #f3e8dc 100%); }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 55px; align-items: center; }
+    .eyebrow { color: var(--red); text-transform: uppercase; letter-spacing: .17em; font-size: .76rem; font-weight: bold; }
+    h1,h2,h3 { font-family: Georgia, 'Times New Roman', serif; color: var(--navy); line-height: 1.15; }
+    h1 { font-size: clamp(2.7rem, 6vw, 4.8rem); margin: 16px 0 20px; }
+    h1 em { color: var(--red); font-weight: normal; }
+    .hero p { color: #596477; font-size: 1.12rem; max-width: 570px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .hero-art { min-height: 350px; border-radius: 48% 48% 8px 8px; background: linear-gradient(145deg, #d9e1e7, #f1d9c7); display: grid; place-items: center; padding: 30px; text-align: center; position: relative; overflow: hidden; }
+    .hero-art:before { content: "Bonjour"; font: italic clamp(3rem, 7vw, 5.8rem) Georgia,serif; color: rgba(23,43,77,.82); transform: rotate(-8deg); }
+    .hero-art:after { content: "LEARN • SPEAK • CONNECT"; position: absolute; bottom: 34px; font-size: .7rem; letter-spacing: .2em; color: var(--navy); }
+    section { padding: 78px 0; }
+    .section-heading { text-align: center; max-width: 680px; margin: 0 auto 42px; }
+    .section-heading h2 { font-size: clamp(2rem,4vw,3rem); margin: 10px 0 14px; }
+    .section-heading p { color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+    .card { background: white; border: 1px solid #eee8df; padding: 28px; border-radius: 9px; }
+    .card .number { color: var(--red); font: 1.5rem Georgia,serif; }
+    .card h3 { font-size: 1.35rem; margin: 12px 0 8px; }
+    .card p { color: var(--muted); margin-bottom: 0; }
+    .about { background: white; }
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 55px; align-items: center; }
+    .about-mark { min-height: 300px; background: #e8edf0; border-radius: 8px; display: grid; place-items: center; color: var(--navy); font: italic 2.5rem Georgia,serif; }
+    .about h2 { font-size: clamp(2rem,4vw,3rem); }
+    .about p { color: var(--muted); }
+    .features { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .features span { background: var(--cream); padding: 9px 14px; border-radius: 30px; color: var(--navy); font-size: .9rem; }
+    .contact { background: var(--navy); color: white; text-align: center; }
+    .contact h2 { color: white; font-size: clamp(2rem,4vw,3rem); }
+    .contact p { color: #dce3ed; max-width: 600px; margin: 0 auto 25px; }
+    .contact .button { background: white; color: var(--navy); }
+    footer { padding: 25px 0; text-align: center; color: var(--muted); font-size: .86rem; }
+    @media (max-width: 760px) {
+      .nav { padding: 15px 0; align-items: flex-start; flex-direction: column; }
+      nav { gap: 13px; }
+      .hero { padding: 65px 0; }
+      .hero-grid,.about-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero-art { min-height: 230px; }
+      .cards { grid-template-columns: 1fr; }
+      section { padding: 60px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">French with Diana <span>Apprendre le français, avec confiance</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#classes">How it works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Your French-learning journey starts here</div>
+          <h1>Discover the joy of speaking <em>French.</em></h1>
+          <p>Personalised, welcoming French lessons for children, teens and adults. Build your skills and confidence, one conversation at a time.</p>
+          <div class="actions">
+            <a class="button" href="#contact">Enquire about classes</a>
+            <a class="button secondary" href="#courses">Explore lessons</a>
+          </div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Decorative Bonjour lettering"></div>
+      </div>
+    </section>
+
+    <section id="courses">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Find your starting point</div>
+          <h2>French lessons for every stage</h2>
+          <p>Whether you are starting from zero or looking to improve, lessons can be adapted to your goals and current level.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="number">01</div><h3>Beginners</h3><p>Build a strong foundation with essential vocabulary, pronunciation and everyday expressions.</p></article>
+          <article class="card"><div class="number">02</div><h3>Growing confidence</h3><p>Strengthen grammar, listening and speaking skills through guided practice and conversation.</p></article>
+          <article class="card"><div class="number">03</div><h3>Personal learning goals</h3><p>Work towards your own goals, whether for school, travel, work or the pleasure of learning.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-mark" aria-label="French learning">Bienvenue !</div>
+        <div>
+          <div class="eyebrow">A little about the classes</div>
+          <h2>Learn at your pace, with support along the way.</h2>
+          <p>Bonjour! I'm Diana, and I would love to help you on your French-learning journey. My goal is to make learning welcoming, practical and enjoyable.</p>
+          <p>Lessons are adapted to each learner's level, interests and expectations. We can focus on building a foundation, improving conversation or practising specific skills.</p>
+          <div class="features"><span>All ages</span><span>Personalised lessons</span><span>Supportive learning</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="classes">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Flexible learning</div>
+          <h2>Choose how you learn</h2>
+          <p>Learn in the format that works best for you.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><h3>Online classes</h3><p>Learn from the comfort of your home with online lessons.</p></article>
+          <article class="card"><h3>In-person classes</h3><p>Meet for face-to-face learning. Ask about current availability and location.</p></article>
+          <article class="card"><h3>A plan for you</h3><p>Discuss your level and goals so lessons can be shaped around what you want to achieve.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="eyebrow">À bientôt !</div>
+        <h2>Ready to start learning French?</h2>
+        <p>Tell me a little about yourself, your current French level and what you hope to achieve. I'll be happy to discuss the next steps.</p>
+        <div class="cards contact-options" style="max-width:850px;margin:30px auto 0;text-align:left">
+          <article class="card">
+            <h3>WhatsApp</h3>
+            <p>Message me to ask a question or discuss lesson availability.</p>
+            <a class="button" href="https://wa.me/YOURNUMBER">Chat on WhatsApp</a>
+          </article>
+          <article class="card">
+            <h3>Email</h3>
+            <p>Send me your questions and tell me what you would like to learn.</p>
+            <a class="button" href="mailto:YOUR_EMAIL@example.com?subject=French%20class%20enquiry">Email Diana</a>
+          </article>
+          <article class="card">
+            <h3>Book a class</h3>
+            <p>Ready to get started? Use the booking link to request a lesson.</p>
+            <a class="button" href="YOUR_BOOKING_LINK">Book a lesson</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© <span id="year"></span> French with Diana</div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
